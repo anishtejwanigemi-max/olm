@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: olm
+  namespace: default
+  title: olm
+  description: Auto-generated component for https://github.com/anishtejwanigemi-max/olm
+  annotations:
+    github.com/project-slug: anishtejwanigemi-max/olm
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:guest
